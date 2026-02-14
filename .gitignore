@@ -1,0 +1,5 @@
+.env
+__pycache__/
+*.pyc
+scripts/test_api_response.json
+scripts/test_explore_detail.json
